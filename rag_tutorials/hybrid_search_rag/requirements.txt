@@ -10,3 +10,4 @@ rerankers==0.6.0
 spacy>=3.7.0
 streamlit
 anthropic
+pillow>=12.3.0 # not directly required, pinned by Snyk to avoid a vulnerability
